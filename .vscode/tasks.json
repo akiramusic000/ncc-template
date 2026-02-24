@@ -7,11 +7,13 @@
             "isBackground": true,
             "command": "ncc-watch",
             "problemMatcher": {
+                "owner": "ncc",
+                "source": "ncc",
                 "base": "$gcc",
                 "background": {
                     "activeOnStart": true,
                     "beginsPattern": "^Update!",
-                    "endsPattern": "^Build done!",
+                    "endsPattern": "^Build done!"
                 }
             },
             "group": {
@@ -19,7 +21,8 @@
                 "isDefault": true
             },
             "presentation": {
-                "reveal": "silent",
+                "reveal": "never",
+                "focus": false,
                 "panel": "dedicated"
             }
         }
